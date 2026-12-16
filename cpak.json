@@ -4,7 +4,7 @@
   "name": "Heroic Games Launcher",
   "description": "Install and play games from Epic, GOG and Amazon.",
   "version": "2.22.2",
-  "image": "ghcr.io/containerpak/heroic@sha256:5179d60c912f08115634732dd603e9c814a0369bbc14c79b83e2981e7a72c945",
+  "image": "ghcr.io/containerpak/heroic@sha256:783697f326e0621c07d8a915b5e61b292e64b912d632e3ca5abce34c1db600b5",
   "binaries": [
     "/opt/Heroic/heroic"
   ],
